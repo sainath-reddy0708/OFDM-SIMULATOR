@@ -1,0 +1,18 @@
+OFDM SIMULATOR
+
+-------------------------------
+Input file loaded successfully.
+
+========== OFDM SIMULATION ==========
+Number of Subcarriers : 8
+Cyclic Prefix Length  : 2
+
+Transmitted Bits:
+1 0 1 1 0 0 1 0
+
+Received Bits:
+1 0 1 1 0 0 1 0
+
+Bit Error Rate (BER): 0.000000
+
+=====================================
